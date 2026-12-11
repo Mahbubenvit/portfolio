@@ -1458,7 +1458,7 @@
           <span class="kicker">Web projects</span>
           <h2>React &amp; JavaScript builds.</h2>
         </div>
-        <p class="section-intro">Five deployed web apps, from a volunteer-events platform to a market-price tracker for Bangladesh. Each one is live; open a card for the write-up and links.</p>
+        <p class="section-intro">Six deployed web apps, from a GeoAI urban-heat platform and a volunteer-events platform to a market-price tracker for Bangladesh. Each one is live; open a card for the write-up and links.</p>
       </div>
       <div class="project-grid" id="web-grid"></div>
     </div>
@@ -1557,8 +1557,22 @@
       <text x="62" y="205" font-family="Work Sans, sans-serif" font-size="22" fill="${ink}" fill-opacity=".75">${sub}</text></svg>`;
   }
   const GH = 'https://github.com/sanimmahbub456-creator/';
-  const webOrder = ['project-handstogether','project-bazardor','project-fitlog','project-devstack','project-movie'];
+  const webOrder = ['project-geoheat','project-handstogether','project-bazardor','project-fitlog','project-devstack','project-movie'];
   const projects = {
+    'project-geoheat': {
+      tag: 'GeoAI · Remote Sensing · Full Stack', cardTag: 'GeoAI · Full Stack',
+      title: 'GeoHeat Intelligence',
+      subtitle: 'An urban heat vulnerability platform with satellite data and a GeoAI temperature model',
+      short: 'Explore land surface temperature, vegetation, population exposure and a 250 m heat vulnerability index for Dresden and Dhaka, browse satellite dates on a calendar and see what an AI model learns about the city.',
+      media: `<img src="shots/geoheat.jpg" alt="GeoHeat Intelligence map of Dresden with the heat vulnerability index over a satellite image" loading="lazy">`,
+      stack: ['React', 'TypeScript', 'MapLibre', 'FastAPI', 'PostGIS', 'Python GIS', 'scikit-learn', 'Vercel'],
+      description: `GeoHeat Intelligence turns open satellite data into a heat vulnerability map of a city. Land surface temperature comes from Landsat 8/9 and MODIS, vegetation (NDVI) from Sentinel-2, and population and land cover from WorldPop, ESA WorldCover and OpenStreetMap. These are combined into a 250 m urban heat vulnerability index (UHVI) with selectable classification methods and a weight sensitivity test. Users browse every usable satellite pass of the year on a calendar, and the cards and charts update to the chosen date. A random-forest "GeoAI" model estimates surface temperature from vegetation, built-up share and population; with spatial block cross-validation it explains about 79 % of the variation in Dresden (typical error 1.2 °C), and an error map shows where it is wrong. The platform also offers city comparison, a climate action planner, PDF reports and data exports, with viewer, analyst and admin roles.`,
+      challenges: `Clouds: the satellite scenes are masked pixel by pixel (Landsat QA bits, Sentinel-2 scene classification) so cloudy dates are not mixed into the numbers. The AI model is validated on city blocks it never saw, because ordinary cross-validation would flatter neighbouring cells. Hosting it for free also meant splitting it into a web app, an API and a PostGIS database on three free services and handling their cold starts.`,
+      improvements: `Add water and elevation as model inputs (the model currently predicts the Elbe too warm), add more cities with the same year-round history, add Sentinel-1 radar and LiDAR canopy height, and send alerts when a new hot date is processed.`,
+      live: 'https://geoheat-intelligence.vercel.app', liveLabel: 'Live demo',
+      repo: 'https://github.com/Mahbubenvit/geoheat-intelligenc',
+      meta: [['Type','Full-stack GeoAI web app'], ['Cities','Dresden, Dhaka'], ['Hosting','Vercel (web), Render (API), Neon (PostGIS)'], ['Status','Live demo (free hosting, first load can take a minute)']]
+    },
     'project-handstogether': {
       tag: 'Web App · Full Stack', cardTag: 'Next.js · Full Stack',
       title: 'HandsTogether',
