@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mahbubul Alam — GIS &amp; Remote Sensing Developer</title>
+<title>Mahbubul Alam — Climate, GIS &amp; Remote Sensing Researcher</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -712,11 +712,11 @@
     <nav class="links">
       <a href="#home" onclick="go('home');return false;">Home</a>
       <a href="javascript:void(0)" onclick="go('home','#about')">About</a>
+      <a href="javascript:void(0)" onclick="go('home','#research')">Research</a>
+      <a href="javascript:void(0)" onclick="go('home','#conferences')">Publications</a>
       <a href="javascript:void(0)" onclick="go('home','#skills')">Skills</a>
       <a href="javascript:void(0)" onclick="go('home','#education')">Education</a>
       <a href="javascript:void(0)" onclick="go('home','#experience')">Experience</a>
-      <a href="javascript:void(0)" onclick="go('home','#research')">GIS Research</a>
-      <a href="javascript:void(0)" onclick="go('home','#conferences')">Publications</a>
       <a href="javascript:void(0)" onclick="go('home','#awards')">Awards</a>
       <a href="javascript:void(0)" onclick="go('home','#projects')">Web Projects</a>
       <a href="javascript:void(0)" onclick="go('home','#contact')">Contact</a>
@@ -729,11 +729,11 @@
   <div class="mobile-panel" id="mpanel">
     <a href="javascript:void(0)" onclick="go('home');document.getElementById('mpanel').classList.remove('open')">Home</a>
     <a href="javascript:void(0)" onclick="go('home','#about');document.getElementById('mpanel').classList.remove('open')">About</a>
+    <a href="javascript:void(0)" onclick="go('home','#research');document.getElementById('mpanel').classList.remove('open')">Research</a>
+    <a href="javascript:void(0)" onclick="go('home','#conferences');document.getElementById('mpanel').classList.remove('open')">Publications</a>
     <a href="javascript:void(0)" onclick="go('home','#skills');document.getElementById('mpanel').classList.remove('open')">Skills</a>
     <a href="javascript:void(0)" onclick="go('home','#education');document.getElementById('mpanel').classList.remove('open')">Education</a>
     <a href="javascript:void(0)" onclick="go('home','#experience');document.getElementById('mpanel').classList.remove('open')">Experience</a>
-    <a href="javascript:void(0)" onclick="go('home','#research');document.getElementById('mpanel').classList.remove('open')">GIS Research</a>
-    <a href="javascript:void(0)" onclick="go('home','#conferences');document.getElementById('mpanel').classList.remove('open')">Publications</a>
     <a href="javascript:void(0)" onclick="go('home','#awards');document.getElementById('mpanel').classList.remove('open')">Awards</a>
     <a href="javascript:void(0)" onclick="go('home','#projects');document.getElementById('mpanel').classList.remove('open')">Web Projects</a>
     <a href="javascript:void(0)" onclick="go('home','#contact');document.getElementById('mpanel').classList.remove('open')">Contact</a>
@@ -761,10 +761,10 @@
     </div>
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow"><span class="pulse"></span>Available for research &amp; dev collaborations</span>
+        <span class="eyebrow"><span class="pulse"></span>Open to climate &amp; geospatial research opportunities</span>
         <h1>Hi, I'm <em>Mahbubul Alam</em></h1>
-        <p class="designation"><span class="des-label">I'm a</span> <span id="typed">Full Stack Developer</span><span class="caret" aria-hidden="true"></span></p>
-        <p class="role">I build full-stack web apps with <strong>TypeScript, React, Next.js and Node.js</strong>, and Python-driven geospatial tools for LiDAR and satellite data. Based in Dresden, Germany.</p>
+        <p class="designation"><span class="des-label">I'm a</span> <span id="typed">Climate &amp; Geospatial Researcher</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="role">I study <strong>urban heat, climate vulnerability and adaptation</strong> with satellite data and geospatial analysis, and I build the Python and web tools that turn that data into evidence for decision-makers. Former environmental journalist, based in Dresden, Germany.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="Mahbubul_Alam_Resume.pdf" target="_blank" rel="noopener"><span class="bl">⬇ <span class="lg">View / Download </span>Resume</span></a>
           <a class="btn btn-ghost" href="javascript:void(0)" onclick="go('home','#research')"><span class="bl">GIS<span class="hx"> Research</span></span></a>
@@ -870,6 +870,10 @@
         </div>
         <div class="pillar-list">
           <div class="pillar">
+            <div class="ttl"><span class="ico">☀</span>Climate focus</div>
+            <div class="desc">Urban heat and inequality, green-space access, and climate-change adaptation in agri-food systems, studied with open satellite data and published at international conferences.</div>
+          </div>
+          <div class="pillar">
             <div class="ttl"><span class="ico">◎</span>What I build</div>
             <div class="desc">Geospatial pipelines: LiDAR → DTM/DSM/CHM, satellite time-series trend models, accessibility &amp; suitability analysis in QGIS/PostGIS.</div>
           </div>
@@ -883,6 +887,245 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">GIS research</span>
+          <h2>Selected geospatial work.</h2>
+        </div>
+        <p class="section-intro">Nine research projects spanning urban climate, LiDAR forestry, solar and site-suitability modelling, network analysis and GNSS field survey. Open a project for the full write-up.</p>
+      </div>
+      <div class="project-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-media" style="background:linear-gradient(135deg,#2a1810,#4a2a12);">
+            <span class="pm-tag">Remote Sensing</span>
+            <img src="gis/heat-hpvi-full.jpg" alt="Heat–Poverty Vulnerability Index map of Dhaka" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Mapping the Heat Divide</h3>
+            <p>Spatio-temporal analysis of urban land-surface-temperature hotspots and socio-economic inequality across Dhaka, using a multi-year Landsat/Sentinel time series.</p>
+            <div class="project-stack">
+              <span class="tag">Python</span><span class="tag">Landsat/Sentinel</span><span class="tag">GeoPandas</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-heat')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-media" style="background:linear-gradient(135deg,#0f2a20,#163b2c);">
+            <span class="pm-tag">LiDAR / Forestry</span>
+            <img src="gis/lidar-fieldwork.jpg" alt="Airborne LiDAR drone fieldwork in the forest" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>LiDAR Canopy Segmentation</h3>
+            <p>Airborne-LiDAR (ALS) processing pipeline for Eberswalde City Forest — generating DTM/DSM/CHM layers and segmenting individual tree crowns from raw point clouds.</p>
+            <div class="project-stack">
+              <span class="tag">Python</span><span class="tag">LiDAR (ALS)</span><span class="tag">QGIS</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-lidar')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Peer-reviewed · JGIS 2023</span>
+            <img src="gis/ugs-accessibility.jpg" alt="Urban green space accessibility map of Dhaka with 500 m buffers" loading="lazy" style="object-position:center">
+          </div>
+          <div class="project-body">
+            <h3>Urban Green-Space Distribution &amp; Accessibility, Dhaka</h3>
+            <p>Landsat-based mapping of urban green space across Dhaka and 500 m accessibility analysis for 401,407 buildings — published in the Journal of Geographic Information System (2023).</p>
+            <div class="project-stack">
+              <span class="tag">Landsat</span><span class="tag">ArcGIS</span><span class="tag">ENVI</span><span class="tag">Buffer Analysis</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-greenspace')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Solar Modelling</span>
+            <img src="gis/solar-bialoleka.jpg" alt="Solar roof analysis map, Białołęka, Warsaw" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Comparative Solar Roof Analysis</h3>
+            <p>Roof-level solar analysis ranking three rooftops in Białołęka, Warsaw — 189 panels, ~165 MWh/yr potential output.</p>
+            <div class="project-stack">
+              <span class="tag">QGIS</span><span class="tag">Spatial Analysis</span><span class="tag">Solar Modelling</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-solar')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Network Analysis</span>
+            <img src="gis/brodnicki-mapping.jpg" alt="Spatial mapping of the Brodnicki sub-district" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Brodnicki Spatial Mapping & Network Analysis</h3>
+            <p>Land cover, DSM, Natura 2000 and closest-facility fire-response routing for the Brodnicki sub-district, Poland.</p>
+            <div class="project-stack">
+              <span class="tag">QGIS</span><span class="tag">Corine Land Cover</span><span class="tag">Network Analysis</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-brodnicki')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Site Suitability</span>
+            <img src="gis/timber-yard.jpg" alt="Timber yard suitability map near Woroszyły" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Timber Yard Site Selection</h3>
+            <p>Multi-criteria suitability search for a timber yard near Woroszyły — road access, 3.2 km drive limit and flood-safe elevation.</p>
+            <div class="project-stack">
+              <span class="tag">QGIS</span><span class="tag">Suitability Analysis</span><span class="tag">Flood Zoning</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-timber')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Field Survey</span>
+            <img src="gis/gnss-accuracy.jpg" alt="GNSS receiver positional accuracy poster" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>GNSS Receiver Accuracy Assessment</h3>
+            <p>Field comparison of a mobile GNSS receiver against a Stonex receiver under varying forest canopy cover, central Poland.</p>
+            <div class="project-stack">
+              <span class="tag">GNSS</span><span class="tag">Field Survey</span><span class="tag">Accuracy Assessment</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-gnss')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Python</span>
+            <img src="gis/ndvi-analysis.jpg" alt="Python code and NDVI histograms" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Seasonal NDVI Analysis</h3>
+            <p>A Python workflow that computes NDVI for summer and winter scenes and compares the two vegetation distributions.</p>
+            <div class="project-stack">
+              <span class="tag">Python</span><span class="tag">NDVI</span><span class="tag">Matplotlib</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-ndvi')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <span class="pm-tag">Urban Climate</span>
+            <img src="gis/dresden-lst.jpg" alt="Land surface temperature map of Dresden" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Dresden Summer Heat Map</h3>
+            <p>Land surface temperature of Dresden in summer 2023, generated in Google Earth Engine and mapped in QGIS.</p>
+            <div class="project-stack">
+              <span class="tag">Google Earth Engine</span><span class="tag">QGIS</span><span class="tag">LST</span>
+            </div>
+            <div class="project-foot">
+              <button class="view-more" onclick="go('project-dresden')">View details →</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFERENCES -->
+  <section id="conferences">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Publications &amp; conferences</span>
+          <h2>Published and presented.</h2>
+        </div>
+        <p class="section-intro">A peer-reviewed journal article and conference papers on urban heat, green space and precision agriculture, presented orally and as posters at international remote-sensing and geoinformatics conferences.</p>
+      </div>
+      <h3 class="conf-sub">Publications</h3>
+      <ol class="pub-list">
+        <li class="pub-item"><span class="pub-year">2026</span><div><span class="pub-type">Conference paper · Oral</span><h4>Urban Morphology as a Driver of Surface Thermal Patterns: A Multi-Sensor Remote Sensing Assessment (2014–2024)</h4><p><b>Mahbubul Alam</b>, Jan-Peter Mund · Proceedings of the 6th International Electronic Conference on Remote Sensing (ECRS-6), 19–21 Oct 2026, MDPI, Basel</p></div><div class="pub-links"><a class="chip-btn primary" href="https://sciforum.net/paper/34645" target="_blank" rel="noopener">Read ↗</a></div></li>
+        <li class="pub-item"><span class="pub-year">2026</span><div><span class="pub-type">Conference paper · Poster</span><h4>Sparse-Sample Reconstruction of Crop Vigor Using Sentinel-2 NDVI: A Preliminary Benchmark of IDW and Kriging for Precision Agriculture</h4><p><b>Mahbubul Alam</b>, Abdullah All Mamun · Proceedings of the 6th International Electronic Conference on Remote Sensing (ECRS-6), 19–21 Oct 2026, MDPI, Basel</p></div><div class="pub-links"><a class="chip-btn primary" href="https://sciforum.net/paper/34516" target="_blank" rel="noopener">Read ↗</a></div></li>
+        <li class="pub-item"><span class="pub-year">2026</span><div><span class="pub-type">Conference paper · Oral</span><h4>Urban Hotspot Dynamics</h4><p><b>Mahbubul Alam</b>, Gulam Mohiuddin, Jan-Peter Mund · AGIT 2026 – Conference for Geoinformatics, Salzburg, Austria</p></div><div class="pub-links"><a class="chip-btn primary" href="https://eplus.uni-salzburg.at/agit/download/pdf/14146135" target="_blank" rel="noopener">PDF ↗</a></div></li>
+        <li class="pub-item"><span class="pub-year">2023</span><div><span class="pub-type">Journal article · Peer-reviewed</span><h4>GIS-Based Analysis to Identify the Distribution and Accessibility of Urban Green Space in Dhaka Metropolitan City, Bangladesh</h4><p>Mohammad Wahidur Khan, Md. Sazzad Hossain, <b>Mahbubul Alam</b> · <i>Journal of Geographic Information System</i>, 15(1), 35–52 · doi:10.4236/jgis.2023.151003</p></div><div class="pub-links"><a class="chip-btn primary" href="https://doi.org/10.4236/jgis.2023.151003" target="_blank" rel="noopener">DOI ↗</a><a class="chip-btn primary" href="https://www.scirp.org/pdf/jgis_2023021014112367.pdf" target="_blank" rel="noopener">PDF ↗</a><button class="chip-btn" onclick="openShot('gis/ugs-accessibility.jpg')">Map</button></div></li>
+      </ol>
+      <h3 class="conf-sub">Conference presentations</h3>
+      <div class="conf-stats">
+        <div><b>3</b><span>International conferences</span></div>
+        <div><b>2</b><span>Oral presentations</span></div>
+        <div><b>2</b><span>Poster presentations</span></div>
+        <div><b>4</b><span>Publications</span></div>
+      </div>
+      <div class="conf-list">
+        <article class="conf-card">
+          <div class="conf-media" onclick="openShot('conf/ecrs-slides.jpg')">
+            <span class="pm-tag">MDPI · Online</span>
+            <img src="conf/ecrs-slides.jpg" style="object-position:left center" alt="6th International Electronic Conference on Remote Sensing (ECRS-6)" loading="lazy">
+          </div>
+          <div class="conf-body">
+            <span class="conf-event">6th International Electronic Conference on Remote Sensing (ECRS-6)</span>
+            <span class="conf-meta">MDPI Remote Sensing · 19–21 October 2026 · Online</span>
+            <div class="conf-paper"><h3><span class="conf-role">Oral</span>Urban Morphology as a Driver of Surface Thermal Patterns: A Multi-Sensor Remote Sensing Assessment (2014–2024)</h3><p>Mahbubul Alam, Jan-Peter Mund · Proceedings of ECRS-6, MDPI, Basel</p></div><div class="conf-paper"><h3><span class="conf-role alt">Poster</span>Sparse-Sample Reconstruction of Crop Vigor Using Sentinel-2 NDVI: A Preliminary Benchmark of IDW and Kriging for Precision Agriculture</h3><p>Mahbubul Alam, Abdullah All Mamun · Proceedings of ECRS-6, MDPI, Basel</p></div>
+            <div class="conf-actions"><a class="chip-btn primary" href="https://sciforum.net/paper/34645" target="_blank" rel="noopener">Oral paper ↗</a><a class="chip-btn primary" href="https://sciforum.net/paper/34516" target="_blank" rel="noopener">Poster paper ↗</a><button class="chip-btn" onclick="openShot('conf/ecrs-poster.jpg')">View poster</button><button class="chip-btn" onclick="openShot('conf/ecrs-oral.jpg')">Oral certificate</button><button class="chip-btn" onclick="openShot('conf/ecrs-poster-cert.jpg')">Poster certificate</button></div>
+          </div>
+        </article>
+        <article class="conf-card">
+          <div class="conf-media" onclick="openShot('conf/agit-talk.jpg')">
+            <span class="pm-tag">Salzburg · Austria</span>
+            <img src="conf/agit-talk.jpg" alt="AGIT 2026 — Conference for Geoinformatics" loading="lazy">
+          </div>
+          <div class="conf-body">
+            <span class="conf-event">AGIT 2026 — Conference for Geoinformatics</span>
+            <span class="conf-meta">Z_GIS, University of Salzburg · 8 July 2026 · Salzburg, Austria</span>
+            <div class="conf-paper"><h3><span class="conf-role">Oral</span>Urban Hotspot Dynamics</h3><p>Mahbubul Alam, Gulam Mohiuddin, Jan-Peter Mund</p></div>
+            <div class="conf-actions"><a class="chip-btn primary" href="https://eplus.uni-salzburg.at/agit/download/pdf/14146135" target="_blank" rel="noopener">Read paper ↗</a><button class="chip-btn" onclick="openShot('conf/agit-talk.jpg')">Talk photo</button></div>
+          </div>
+        </article>
+        <article class="conf-card">
+          <div class="conf-media" onclick="openShot('conf/ieee-syp-photo.jpg')">
+            <span class="pm-tag">Naples · Italy</span>
+            <img src="conf/ieee-syp-photo.jpg" alt="IEEE GRSS Student &amp; Young Professionals (SYP) Summit 2026" loading="lazy">
+          </div>
+          <div class="conf-body">
+            <span class="conf-event">IEEE GRSS Student &amp; Young Professionals (SYP) Summit 2026</span>
+            <span class="conf-meta">IEEE Geoscience and Remote Sensing Society · 14–15 November 2026 · Naples, Italy</span>
+            <div class="conf-paper"><h3><span class="conf-role alt">Poster</span>Growing Cities, Rising Heat — Urban morphology as a driver of surface thermal patterns: a decade of Earth observation over Dhaka</h3><p>Mahbubul Alam, Jan-Peter Mund · Poster 005</p></div>
+            <div class="conf-actions"><button class="chip-btn" onclick="openShot('conf/ieee-syp-photo.jpg')">Event photo</button><button class="chip-btn" onclick="openShot('conf/ieee-syp-cert.jpg')">Attendance certificate</button></div>
+          </div>
+        </article>
+      </div>
+      <div class="cert-strip"><figure onclick="openShot('conf/ecrs-oral.jpg')"><img src="conf/ecrs-oral.jpg" alt="Oral Presenter certificate" loading="lazy"><figcaption><b>Oral Presenter</b>ECRS-6 · MDPI</figcaption></figure><figure onclick="openShot('conf/ecrs-poster-cert.jpg')"><img src="conf/ecrs-poster-cert.jpg" alt="Poster Presenter certificate" loading="lazy"><figcaption><b>Poster Presenter</b>ECRS-6 · MDPI</figcaption></figure><figure onclick="openShot('conf/ecrs-participation.jpg')"><img src="conf/ecrs-participation.jpg" alt="Participation certificate" loading="lazy"><figcaption><b>Participation</b>ECRS-6 · MDPI</figcaption></figure><figure onclick="openShot('conf/ieee-syp-cert.jpg')"><img src="conf/ieee-syp-cert.jpg" alt="Attendance certificate" loading="lazy"><figcaption><b>Attendance</b>IEEE GRSS SYP 2026</figcaption></figure></div>
     </div>
   </section>
 
@@ -1207,246 +1450,6 @@
           </div>
         </article>
       </div>
-    </div>
-  </section>
-
-  <!-- WEB PROJECTS -->
-  <!-- RESEARCH -->
-  <section id="research">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <span class="kicker">GIS research</span>
-          <h2>Selected geospatial work.</h2>
-        </div>
-        <p class="section-intro">Nine research projects spanning urban climate, LiDAR forestry, solar and site-suitability modelling, network analysis and GNSS field survey. Open a project for the full write-up.</p>
-      </div>
-      <div class="project-grid">
-
-        <!-- Project 1 -->
-        <div class="project-card">
-          <div class="project-media" style="background:linear-gradient(135deg,#2a1810,#4a2a12);">
-            <span class="pm-tag">Remote Sensing</span>
-            <img src="gis/heat-hpvi-full.jpg" alt="Heat–Poverty Vulnerability Index map of Dhaka" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>Mapping the Heat Divide</h3>
-            <p>Spatio-temporal analysis of urban land-surface-temperature hotspots and socio-economic inequality across Dhaka, using a multi-year Landsat/Sentinel time series.</p>
-            <div class="project-stack">
-              <span class="tag">Python</span><span class="tag">Landsat/Sentinel</span><span class="tag">GeoPandas</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-heat')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card">
-          <div class="project-media" style="background:linear-gradient(135deg,#0f2a20,#163b2c);">
-            <span class="pm-tag">LiDAR / Forestry</span>
-            <img src="gis/lidar-fieldwork.jpg" alt="Airborne LiDAR drone fieldwork in the forest" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>LiDAR Canopy Segmentation</h3>
-            <p>Airborne-LiDAR (ALS) processing pipeline for Eberswalde City Forest — generating DTM/DSM/CHM layers and segmenting individual tree crowns from raw point clouds.</p>
-            <div class="project-stack">
-              <span class="tag">Python</span><span class="tag">LiDAR (ALS)</span><span class="tag">QGIS</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-lidar')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Peer-reviewed · JGIS 2023</span>
-            <img src="gis/ugs-accessibility.jpg" alt="Urban green space accessibility map of Dhaka with 500 m buffers" loading="lazy" style="object-position:center">
-          </div>
-          <div class="project-body">
-            <h3>Urban Green-Space Distribution &amp; Accessibility, Dhaka</h3>
-            <p>Landsat-based mapping of urban green space across Dhaka and 500 m accessibility analysis for 401,407 buildings — published in the Journal of Geographic Information System (2023).</p>
-            <div class="project-stack">
-              <span class="tag">Landsat</span><span class="tag">ArcGIS</span><span class="tag">ENVI</span><span class="tag">Buffer Analysis</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-greenspace')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Solar Modelling</span>
-            <img src="gis/solar-bialoleka.jpg" alt="Solar roof analysis map, Białołęka, Warsaw" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>Comparative Solar Roof Analysis</h3>
-            <p>Roof-level solar analysis ranking three rooftops in Białołęka, Warsaw — 189 panels, ~165 MWh/yr potential output.</p>
-            <div class="project-stack">
-              <span class="tag">QGIS</span><span class="tag">Spatial Analysis</span><span class="tag">Solar Modelling</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-solar')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Network Analysis</span>
-            <img src="gis/brodnicki-mapping.jpg" alt="Spatial mapping of the Brodnicki sub-district" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>Brodnicki Spatial Mapping & Network Analysis</h3>
-            <p>Land cover, DSM, Natura 2000 and closest-facility fire-response routing for the Brodnicki sub-district, Poland.</p>
-            <div class="project-stack">
-              <span class="tag">QGIS</span><span class="tag">Corine Land Cover</span><span class="tag">Network Analysis</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-brodnicki')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Site Suitability</span>
-            <img src="gis/timber-yard.jpg" alt="Timber yard suitability map near Woroszyły" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>Timber Yard Site Selection</h3>
-            <p>Multi-criteria suitability search for a timber yard near Woroszyły — road access, 3.2 km drive limit and flood-safe elevation.</p>
-            <div class="project-stack">
-              <span class="tag">QGIS</span><span class="tag">Suitability Analysis</span><span class="tag">Flood Zoning</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-timber')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Field Survey</span>
-            <img src="gis/gnss-accuracy.jpg" alt="GNSS receiver positional accuracy poster" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>GNSS Receiver Accuracy Assessment</h3>
-            <p>Field comparison of a mobile GNSS receiver against a Stonex receiver under varying forest canopy cover, central Poland.</p>
-            <div class="project-stack">
-              <span class="tag">GNSS</span><span class="tag">Field Survey</span><span class="tag">Accuracy Assessment</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-gnss')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Python</span>
-            <img src="gis/ndvi-analysis.jpg" alt="Python code and NDVI histograms" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>Seasonal NDVI Analysis</h3>
-            <p>A Python workflow that computes NDVI for summer and winter scenes and compares the two vegetation distributions.</p>
-            <div class="project-stack">
-              <span class="tag">Python</span><span class="tag">NDVI</span><span class="tag">Matplotlib</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-ndvi')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-media">
-            <span class="pm-tag">Urban Climate</span>
-            <img src="gis/dresden-lst.jpg" alt="Land surface temperature map of Dresden" loading="lazy">
-          </div>
-          <div class="project-body">
-            <h3>Dresden Summer Heat Map</h3>
-            <p>Land surface temperature of Dresden in summer 2023, generated in Google Earth Engine and mapped in QGIS.</p>
-            <div class="project-stack">
-              <span class="tag">Google Earth Engine</span><span class="tag">QGIS</span><span class="tag">LST</span>
-            </div>
-            <div class="project-foot">
-              <button class="view-more" onclick="go('project-dresden')">View details →</button>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONFERENCES -->
-  <section id="conferences">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <span class="kicker">Publications &amp; conferences</span>
-          <h2>Published and presented.</h2>
-        </div>
-        <p class="section-intro">A peer-reviewed journal article and conference papers on urban heat, green space and precision agriculture, presented orally and as posters at international remote-sensing and geoinformatics conferences.</p>
-      </div>
-      <h3 class="conf-sub">Publications</h3>
-      <ol class="pub-list">
-        <li class="pub-item"><span class="pub-year">2026</span><div><span class="pub-type">Conference paper · Oral</span><h4>Urban Morphology as a Driver of Surface Thermal Patterns: A Multi-Sensor Remote Sensing Assessment (2014–2024)</h4><p><b>Mahbubul Alam</b>, Jan-Peter Mund · Proceedings of the 6th International Electronic Conference on Remote Sensing (ECRS-6), 19–21 Oct 2026, MDPI, Basel</p></div><div class="pub-links"><a class="chip-btn primary" href="https://sciforum.net/paper/34645" target="_blank" rel="noopener">Read ↗</a></div></li>
-        <li class="pub-item"><span class="pub-year">2026</span><div><span class="pub-type">Conference paper · Poster</span><h4>Sparse-Sample Reconstruction of Crop Vigor Using Sentinel-2 NDVI: A Preliminary Benchmark of IDW and Kriging for Precision Agriculture</h4><p><b>Mahbubul Alam</b>, Abdullah All Mamun · Proceedings of the 6th International Electronic Conference on Remote Sensing (ECRS-6), 19–21 Oct 2026, MDPI, Basel</p></div><div class="pub-links"><a class="chip-btn primary" href="https://sciforum.net/paper/34516" target="_blank" rel="noopener">Read ↗</a></div></li>
-        <li class="pub-item"><span class="pub-year">2026</span><div><span class="pub-type">Conference paper · Oral</span><h4>Urban Hotspot Dynamics</h4><p><b>Mahbubul Alam</b>, Gulam Mohiuddin, Jan-Peter Mund · AGIT 2026 – Conference for Geoinformatics, Salzburg, Austria</p></div><div class="pub-links"><a class="chip-btn primary" href="https://eplus.uni-salzburg.at/agit/download/pdf/14146135" target="_blank" rel="noopener">PDF ↗</a></div></li>
-        <li class="pub-item"><span class="pub-year">2023</span><div><span class="pub-type">Journal article · Peer-reviewed</span><h4>GIS-Based Analysis to Identify the Distribution and Accessibility of Urban Green Space in Dhaka Metropolitan City, Bangladesh</h4><p>Mohammad Wahidur Khan, Md. Sazzad Hossain, <b>Mahbubul Alam</b> · <i>Journal of Geographic Information System</i>, 15(1), 35–52 · doi:10.4236/jgis.2023.151003</p></div><div class="pub-links"><a class="chip-btn primary" href="https://doi.org/10.4236/jgis.2023.151003" target="_blank" rel="noopener">DOI ↗</a><a class="chip-btn primary" href="https://www.scirp.org/pdf/jgis_2023021014112367.pdf" target="_blank" rel="noopener">PDF ↗</a><button class="chip-btn" onclick="openShot('gis/ugs-accessibility.jpg')">Map</button></div></li>
-      </ol>
-      <h3 class="conf-sub">Conference presentations</h3>
-      <div class="conf-stats">
-        <div><b>3</b><span>International conferences</span></div>
-        <div><b>2</b><span>Oral presentations</span></div>
-        <div><b>2</b><span>Poster presentations</span></div>
-        <div><b>4</b><span>Publications</span></div>
-      </div>
-      <div class="conf-list">
-        <article class="conf-card">
-          <div class="conf-media" onclick="openShot('conf/ecrs-slides.jpg')">
-            <span class="pm-tag">MDPI · Online</span>
-            <img src="conf/ecrs-slides.jpg" style="object-position:left center" alt="6th International Electronic Conference on Remote Sensing (ECRS-6)" loading="lazy">
-          </div>
-          <div class="conf-body">
-            <span class="conf-event">6th International Electronic Conference on Remote Sensing (ECRS-6)</span>
-            <span class="conf-meta">MDPI Remote Sensing · 19–21 October 2026 · Online</span>
-            <div class="conf-paper"><h3><span class="conf-role">Oral</span>Urban Morphology as a Driver of Surface Thermal Patterns: A Multi-Sensor Remote Sensing Assessment (2014–2024)</h3><p>Mahbubul Alam, Jan-Peter Mund · Proceedings of ECRS-6, MDPI, Basel</p></div><div class="conf-paper"><h3><span class="conf-role alt">Poster</span>Sparse-Sample Reconstruction of Crop Vigor Using Sentinel-2 NDVI: A Preliminary Benchmark of IDW and Kriging for Precision Agriculture</h3><p>Mahbubul Alam, Abdullah All Mamun · Proceedings of ECRS-6, MDPI, Basel</p></div>
-            <div class="conf-actions"><a class="chip-btn primary" href="https://sciforum.net/paper/34645" target="_blank" rel="noopener">Oral paper ↗</a><a class="chip-btn primary" href="https://sciforum.net/paper/34516" target="_blank" rel="noopener">Poster paper ↗</a><button class="chip-btn" onclick="openShot('conf/ecrs-poster.jpg')">View poster</button><button class="chip-btn" onclick="openShot('conf/ecrs-oral.jpg')">Oral certificate</button><button class="chip-btn" onclick="openShot('conf/ecrs-poster-cert.jpg')">Poster certificate</button></div>
-          </div>
-        </article>
-        <article class="conf-card">
-          <div class="conf-media" onclick="openShot('conf/agit-talk.jpg')">
-            <span class="pm-tag">Salzburg · Austria</span>
-            <img src="conf/agit-talk.jpg" alt="AGIT 2026 — Conference for Geoinformatics" loading="lazy">
-          </div>
-          <div class="conf-body">
-            <span class="conf-event">AGIT 2026 — Conference for Geoinformatics</span>
-            <span class="conf-meta">Z_GIS, University of Salzburg · 8 July 2026 · Salzburg, Austria</span>
-            <div class="conf-paper"><h3><span class="conf-role">Oral</span>Urban Hotspot Dynamics</h3><p>Mahbubul Alam, Gulam Mohiuddin, Jan-Peter Mund</p></div>
-            <div class="conf-actions"><a class="chip-btn primary" href="https://eplus.uni-salzburg.at/agit/download/pdf/14146135" target="_blank" rel="noopener">Read paper ↗</a><button class="chip-btn" onclick="openShot('conf/agit-talk.jpg')">Talk photo</button></div>
-          </div>
-        </article>
-        <article class="conf-card">
-          <div class="conf-media" onclick="openShot('conf/ieee-syp-photo.jpg')">
-            <span class="pm-tag">Naples · Italy</span>
-            <img src="conf/ieee-syp-photo.jpg" alt="IEEE GRSS Student &amp; Young Professionals (SYP) Summit 2026" loading="lazy">
-          </div>
-          <div class="conf-body">
-            <span class="conf-event">IEEE GRSS Student &amp; Young Professionals (SYP) Summit 2026</span>
-            <span class="conf-meta">IEEE Geoscience and Remote Sensing Society · 14–15 November 2026 · Naples, Italy</span>
-            <div class="conf-paper"><h3><span class="conf-role alt">Poster</span>Growing Cities, Rising Heat — Urban morphology as a driver of surface thermal patterns: a decade of Earth observation over Dhaka</h3><p>Mahbubul Alam, Jan-Peter Mund · Poster 005</p></div>
-            <div class="conf-actions"><button class="chip-btn" onclick="openShot('conf/ieee-syp-photo.jpg')">Event photo</button><button class="chip-btn" onclick="openShot('conf/ieee-syp-cert.jpg')">Attendance certificate</button></div>
-          </div>
-        </article>
-      </div>
-      <div class="cert-strip"><figure onclick="openShot('conf/ecrs-oral.jpg')"><img src="conf/ecrs-oral.jpg" alt="Oral Presenter certificate" loading="lazy"><figcaption><b>Oral Presenter</b>ECRS-6 · MDPI</figcaption></figure><figure onclick="openShot('conf/ecrs-poster-cert.jpg')"><img src="conf/ecrs-poster-cert.jpg" alt="Poster Presenter certificate" loading="lazy"><figcaption><b>Poster Presenter</b>ECRS-6 · MDPI</figcaption></figure><figure onclick="openShot('conf/ecrs-participation.jpg')"><img src="conf/ecrs-participation.jpg" alt="Participation certificate" loading="lazy"><figcaption><b>Participation</b>ECRS-6 · MDPI</figcaption></figure><figure onclick="openShot('conf/ieee-syp-cert.jpg')"><img src="conf/ieee-syp-cert.jpg" alt="Attendance certificate" loading="lazy"><figcaption><b>Attendance</b>IEEE GRSS SYP 2026</figcaption></figure></div>
     </div>
   </section>
 
@@ -1996,7 +1999,7 @@
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   (function typed(){
     const el = document.getElementById('typed');
-    const roles = ['Full Stack Developer', 'TypeScript & Next.js Developer', 'GIS & Remote Sensing Developer'];
+    const roles = ['Climate & Geospatial Researcher', 'GIS & Remote Sensing Analyst', 'Full Stack Developer'];
     if(reduce || !el) return;
     let r = 0, i = roles[0].length, del = true;
     function tick(){
