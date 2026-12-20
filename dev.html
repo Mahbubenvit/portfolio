@@ -800,7 +800,7 @@
   <div class="stats">
     <div class="wrap stats-grid">
       <div class="stat"><b class="tabnum"><span data-count="14">14</span>+</b><span>Projects built</span></div>
-      <div class="stat"><b class="tabnum"><span data-count="5">5</span></b><span>Live web apps</span></div>
+      <div class="stat"><b class="tabnum"><span data-count="7">7</span></b><span>Live web apps</span></div>
       <div class="stat"><b class="tabnum"><span data-count="12">12</span></b><span>Dev technologies</span></div>
       <div class="stat"><b class="tabnum"><span data-count="6">6</span></b><span>Countries studied &amp; researched in</span></div>
     </div>
@@ -1458,7 +1458,7 @@
           <span class="kicker">Web projects</span>
           <h2>React &amp; JavaScript builds.</h2>
         </div>
-        <p class="section-intro">Six deployed web apps, from a GeoAI urban-heat platform and a volunteer-events platform to a market-price tracker for Bangladesh. Each one is live; open a card for the write-up and links.</p>
+        <p class="section-intro">Seven deployed web apps, from a GeoAI urban-heat platform and a volunteer-events platform to a market-price tracker for Bangladesh. Each one is live; open a card for the write-up and links.</p>
       </div>
       <div class="project-grid" id="web-grid"></div>
     </div>
@@ -1558,7 +1558,7 @@
       <text x="62" y="205" font-family="Work Sans, sans-serif" font-size="22" fill="${ink}" fill-opacity=".75">${sub}</text></svg>`;
   }
   const GH = 'https://github.com/sanimmahbub456-creator/';
-  const webOrder = ['project-geoheat','project-handstogether','project-bazardor','project-fitlog','project-devstack','project-movie'];
+  const webOrder = ['project-geoheat','project-ecocycle','project-handstogether','project-bazardor','project-fitlog','project-devstack','project-movie'];
   const projects = {
     'project-geoheat': {
       tag: 'GeoAI · Remote Sensing · Full Stack', cardTag: 'GeoAI · Full Stack',
@@ -1573,6 +1573,20 @@
       live: 'https://geoheat-intelligence.vercel.app', liveLabel: 'Live demo',
       repo: 'https://github.com/Mahbubenvit/geoheat-intelligenc',
       meta: [['Type','Full-stack GeoAI web app'], ['Cities','Dresden, Dhaka'], ['Hosting','Vercel (web), Render (API), Neon (PostGIS)'], ['Status','Live demo (free hosting, first load can take a minute)']]
+    },
+    'project-ecocycle': {
+      tag: 'Web App · Full stack', cardTag: 'Next.js + Express',
+      title: 'EcoCycle',
+      subtitle: 'Smart waste collection and recycling platform',
+      short: 'Book a doorstep pickup, pay online and follow your waste to recycling, with separate dashboards for customers, operators and admins.',
+      media: `<img src="shots/ecocycle.jpg" alt="EcoCycle home page" loading="lazy">`,
+      stack: ['Next.js', 'Express', 'MongoDB', 'Stripe', 'Gemini', 'Better Auth', 'Vercel', 'Render'],
+      description: `EcoCycle covers a waste pickup from request to recycling. A customer books a collection, an admin approves it and assigns an operator, the operator records the real weight, and the customer pays through Stripe before the waste is sorted. It has three role-based dashboards, charts, notifications and a Gemini recycling assistant.`,
+      challenges: `Verifying Better Auth tokens in a separate Express API, confirming payments on the server rather than trusting the browser, and fixing role filtering and session bugs after deployment across Vercel, Render and MongoDB Atlas.`,
+      improvements: `Move to TypeScript, add automated tests, email verification and password reset, and a mobile-friendly operator view.`,
+      live: 'https://frontend-fawn-zeta-97.vercel.app/', liveLabel: 'Live site',
+      repo: GH + 'ecocycle',
+      meta: [['Type','Full-stack web app'], ['Hosting','Vercel + Render'], ['Status','Live']]
     },
     'project-handstogether': {
       tag: 'Web App · Full Stack', cardTag: 'Next.js · Full Stack',
