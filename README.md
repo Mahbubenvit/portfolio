@@ -45,7 +45,7 @@ A modern, responsive, single-page portfolio for **Mahbubul Alam**, a full-stack 
 updateportfolio/
 ├── index.html                  # Entire site: HTML, CSS and JS
 ├── hero.jpg                    # Profile photo
-├── Mahbubul_Alam_Resume.pdf    # Resume (view / download)
+├── Mahbubul_Alam_Resume_2026.pdf    # Resume (view / download)
 ├── shots/                      # Web project screenshots
 ├── gis/                        # Research maps and figures
 ├── conf/                       # Conference photos, poster, certificates
